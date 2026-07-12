@@ -1,3 +1,5 @@
+[![CI](https://github.com/Tabasiarash/sql-business-analytics-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Tabasiarash/sql-business-analytics-portfolio/actions/workflows/ci.yml)
+
 # SQL Business Analytics Portfolio
 
 **Status:** Active
